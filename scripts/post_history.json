@@ -9803,5 +9803,39 @@
       "go1-28",
       "composite-literal"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "tech",
+    "domain": "Hardware",
+    "title": "NVIDIA Studio Driver 621.40에서 드라이버 롤아웃 링이 운영 필수인 이유",
+    "slug": "nvidia-studio-driver-rollout-rings",
+    "keywords": [
+      "nvidia-621.40",
+      "nvidia-driver",
+      "windows11",
+      "rollout",
+      "regression",
+      "nvidia",
+      "gpu-driver",
+      "rollout-rings"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "news",
+    "domain": "Web",
+    "title": "Firefox 161 배포 체크: 단축키 커스터마이즈가 정책·지원 티켓을 바꾸는 지점",
+    "slug": "firefox-161-enterprise-shortcut-policies",
+    "keywords": [
+      "firefox-161",
+      "firefox",
+      "mozilla",
+      "release-notes",
+      "enterprise-deployment",
+      "keyboard-shortcuts",
+      "tab-groups",
+      "ip-protection"
+    ]
   }
 ]
