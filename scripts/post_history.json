@@ -9837,5 +9837,39 @@
       "tab-groups",
       "ip-protection"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "type": "news",
+    "domain": "OpenSource",
+    "title": "Matomo 6 업그레이드에서 운영이 깨지는 지점들",
+    "slug": "matomo-6-selfhost-upgrade-pitfalls",
+    "keywords": [
+      "matomo-6.0.0",
+      "matomo",
+      "php-8.1",
+      "self-hosted",
+      "upgrade",
+      "self-hosting",
+      "php",
+      "mysql"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "type": "tech",
+    "domain": "Backend",
+    "title": "WordPress RC에서 플러그인·테마 호환성 체크포인트 설계",
+    "slug": "wordpress-rc-compatibility-checkpoint-testing",
+    "keywords": [
+      "wordpress-7.2-rc3",
+      "wordpress",
+      "plugin-compatibility",
+      "e2e-testing",
+      "upgrade",
+      "ci",
+      "visual-regression",
+      "playwright"
+    ]
   }
 ]
