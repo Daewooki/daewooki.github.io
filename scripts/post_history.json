@@ -9871,5 +9871,39 @@
       "visual-regression",
       "playwright"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "news",
+    "domain": "Database",
+    "title": "ClickHouse 26.11 stable 업그레이드 리허설 템플릿",
+    "slug": "clickhouse-26-11-stable-upgrade-rehearsal",
+    "keywords": [
+      "clickhouse-26.11.5.8",
+      "clickhouse",
+      "olap",
+      "upgrade",
+      "release-notes",
+      "operations",
+      "rollback",
+      "query-plan"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "tech",
+    "domain": "Architecture",
+    "title": "Ref-CAS로 분리한 Git 스토리지: 내 서비스로 번역하기",
+    "slug": "ref-cas-design-patterns",
+    "keywords": [
+      "github-git-storage-architecture",
+      "github",
+      "git",
+      "ref-cas",
+      "blob-storage",
+      "distributed-systems",
+      "object-storage",
+      "ci"
+    ]
   }
 ]
