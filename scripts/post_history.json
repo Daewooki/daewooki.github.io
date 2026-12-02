@@ -9905,5 +9905,39 @@
       "object-storage",
       "ci"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "type": "tech",
+    "domain": "Systems",
+    "title": "systemd v263-rc1의 execve 체크/정책 변화와 CI 선제 검증",
+    "slug": "systemd-263-rc1-execve-policy-ci",
+    "keywords": [
+      "systemd-v263-rc1",
+      "systemd",
+      "linux",
+      "packaging",
+      "ci",
+      "execve-check",
+      "securebits",
+      "mkosi"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "type": "news",
+    "domain": "Tools",
+    "title": "GitHub Release Downloads 장애가 드러낸 배포 파이프라인 단일 의존성",
+    "slug": "github-release-downloads-cicd-single-dependency",
+    "keywords": [
+      "github-release-downloads",
+      "githubstatus",
+      "artifact-delivery",
+      "ci-cd",
+      "resilience",
+      "github",
+      "releases",
+      "cicd"
+    ]
   }
 ]
