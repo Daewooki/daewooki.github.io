@@ -9939,5 +9939,39 @@
       "releases",
       "cicd"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "news",
+    "domain": "DevOps",
+    "title": "Terraform 1.17.3: Go/toolchain 업데이트가 IaC 릴리스 링을 강제하는 이유",
+    "slug": "terraform-patch-rollout-rings",
+    "keywords": [
+      "terraform-1.17.3",
+      "terraform",
+      "iac",
+      "go-toolchain",
+      "release-engineering",
+      "rollout-rings",
+      "contract-testing",
+      "hcp-terraform"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "tech",
+    "domain": "Frontend",
+    "title": "Next.js 16.5: 모노레포 CI 비용을 줄이는 캐시·업그레이드",
+    "slug": "nextjs-165-monorepo-ci-caching-upgrade",
+    "keywords": [
+      "nextjs-16.5",
+      "nextjs",
+      "turbopack",
+      "remote-cache",
+      "ci-upgrade",
+      "github-actions",
+      "monorepo",
+      "caching"
+    ]
   }
 ]
