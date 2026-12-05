@@ -23,6 +23,7 @@ import os
 import random
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -784,11 +785,23 @@ def main() -> int:
     print(f"📅 {now:%Y-%m-%d %H:%M} KST / model={MODEL} / posts={num_posts}")
 
     print("\n🔎 [1/3] 글감 후보 수집 (web search)")
-    try:
-        cands = discover_topics(client, now, history)
-    except Exception as e:  # noqa: BLE001
-        print(f"❌ 후보 수집 실패: {type(e).__name__}: {e}")
-        return 1
+    cands = []
+    for attempt in range(1, 4):
+        try:
+            cands = discover_topics(client, now, history)
+            break
+        except (openai.APIConnectionError, openai.APITimeoutError, openai.RateLimitError,
+                openai.InternalServerError) as e:
+            # 일시적인 네트워크/서버 오류(2026-10-23 APIConnectionError 사례)는 잠시 뒤 다시 시도
+            if attempt == 3:
+                print(f"❌ 후보 수집 실패 (3회 시도): {type(e).__name__}: {e}")
+                return 1
+            wait = 60 * attempt
+            print(f"⚠️ 후보 수집 일시 오류 ({type(e).__name__}) → {wait}s 후 재시도 ({attempt}/3)")
+            time.sleep(wait)
+        except Exception as e:  # noqa: BLE001
+            print(f"❌ 후보 수집 실패: {type(e).__name__}: {e}")
+            return 1
     if not cands:
         print("❌ 후보가 없습니다.")
         return 1

@@ -104,7 +104,19 @@ jobs:
         with:
           path: "_site${{ steps.pages.outputs.base_path }}"
 
+      # 업로드 직후 아티팩트 목록이 비어 보이는 GitHub 측 경합(actions/deploy-pages#451)으로
+      # 배포가 간헐적으로 실패한다. 실패하면 잠시 기다린 뒤 두 번까지 다시 시도한다.
       - name: Deploy to GitHub Pages
         if: steps.detect.outputs.has_new_posts == 'true'
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying deployment
+        if: steps.detect.outputs.has_new_posts == 'true' && steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to GitHub Pages (retry)
+        if: steps.detect.outputs.has_new_posts == 'true' && steps.deployment.outcome == 'failure'
+        id: deployment_retry
         uses: actions/deploy-pages@v4
