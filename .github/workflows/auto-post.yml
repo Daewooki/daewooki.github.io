@@ -1,9 +1,10 @@
 name: Auto Generate Blog Posts
 
 on:
-  # 매일 오전 9시 (KST) = UTC 00:00에 실행
+  # 매일 오전 8:37 (KST) = UTC 23:37 전날에 실행
+  # 정각(특히 00:00 UTC)은 GitHub 스케줄 큐가 몰려 수 시간씩 밀리므로 정각을 피한 시각으로 둔다.
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '37 23 * * *'
 
   # 수동 실행
   workflow_dispatch:
