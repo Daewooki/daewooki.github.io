@@ -9973,5 +9973,38 @@
       "monorepo",
       "caching"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "type": "news",
+    "domain": "AI",
+    "title": "Amazon Ergo 오픈웨이트 모델 운영 체크리스트: Bedrock 편",
+    "slug": "amazon-ergo-open-weights-bedrock-operational-checklist",
+    "keywords": [
+      "amazon-ergo",
+      "amazon-bedrock",
+      "open-weights",
+      "model-license",
+      "re-invent",
+      "aws",
+      "governance",
+      "finops"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "type": "tech",
+    "domain": "Tools",
+    "title": "Gradle 9.9.3 Kotlin DSL incremental compilation이 빨라지는 조건",
+    "slug": "gradle-kotlin-dsl-incremental-compilation",
+    "keywords": [
+      "gradle-9.9.3",
+      "gradle",
+      "kotlin-dsl",
+      "buildsrc",
+      "build-performance",
+      "monorepo",
+      "gradle-profiler"
+    ]
   }
 ]
