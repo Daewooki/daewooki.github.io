@@ -10006,5 +10006,39 @@
       "monorepo",
       "gradle-profiler"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "tech",
+    "domain": "Data",
+    "title": "Collector v0.167.0 업그레이드: 조용한 변경을 계약 테스트로 차단",
+    "slug": "otelcol-167-upgrade-contract-tests",
+    "keywords": [
+      "otelcol-0.167.0",
+      "opentelemetry-collector",
+      "feature-gates",
+      "semconv",
+      "upgrade",
+      "opentelemetry",
+      "otel-collector",
+      "contract-tests"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "news",
+    "domain": "Mobile",
+    "title": "Android QPR2 패치 레벨로 플릿 준수율 계약 세우기",
+    "slug": "android-qpr2-spl-fleet-compliance",
+    "keywords": [
+      "android-december-2026-security-bulletin",
+      "android",
+      "patch-level",
+      "mdm",
+      "cve",
+      "security-patch-level",
+      "qpr",
+      "fleet-compliance"
+    ]
   }
 ]
