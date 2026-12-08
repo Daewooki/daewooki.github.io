@@ -10040,5 +10040,38 @@
       "qpr",
       "fleet-compliance"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "news",
+    "domain": "Security",
+    "title": "Exchange Server OWA XSS 제로데이(CVE-2026-145693) 운영 점검",
+    "slug": "exchange-owa-xss-mitigation-checklist",
+    "keywords": [
+      "cve-2026-145693",
+      "microsoft-exchange",
+      "owa",
+      "csp",
+      "eomt",
+      "exchange-server",
+      "outlook-on-the-web",
+      "emergency-mitigation-service"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "tech",
+    "domain": "Networking",
+    "title": "rustls 기본 PQC 전환과 ECH 이슈를 테스트 계약으로 묶기",
+    "slug": "rustls-pqc-ech-compat-contract",
+    "keywords": [
+      "rustls-0.23.48",
+      "rustls",
+      "pqc",
+      "tls",
+      "ech",
+      "aws-lc-rs",
+      "compatibility-testing"
+    ]
   }
 ]
