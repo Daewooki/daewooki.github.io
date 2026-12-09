@@ -10073,5 +10073,39 @@
       "aws-lc-rs",
       "compatibility-testing"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "tech",
+    "domain": "Languages",
+    "title": "Clojure 1.12.8 *deserialize-code*로 코드 역직렬화 제어하기",
+    "slug": "clojure-deserialize-code-migration",
+    "keywords": [
+      "clojure-1.12.8",
+      "clojure",
+      "deserialize-code",
+      "java-serialization",
+      "ghsa-x4c4-68gp-vrhc",
+      "jvm-serialization",
+      "deserialization",
+      "security"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "news",
+    "domain": "Web",
+    "title": "Firefox 162와 MFSA 2026-136: 조직 배포 타이밍 재설계",
+    "slug": "firefox-162-mfsa-2026-136-deployment-timing",
+    "keywords": [
+      "firefox-162",
+      "firefox",
+      "mfsa2026-136",
+      "enterprise-policy",
+      "release-notes",
+      "enterprise",
+      "security-advisory",
+      "release-management"
+    ]
   }
 ]
