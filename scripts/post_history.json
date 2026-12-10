@@ -10107,5 +10107,39 @@
       "security-advisory",
       "release-management"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "news",
+    "domain": "Database",
+    "title": "Redis 8.12 업그레이드 리허설 체크리스트",
+    "slug": "redis-812-upgrade-rehearsal-checklist",
+    "keywords": [
+      "redis-8.12",
+      "redis",
+      "roaring-bitmap",
+      "sexpire",
+      "vector-search",
+      "upgrade",
+      "performance",
+      "json"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "tech",
+    "domain": "Data",
+    "title": "Grafana 13.4.0 업그레이드: 대시보드·프로비저닝 회귀를 계약 테스트로 묶기",
+    "slug": "grafana-13-4-upgrade-contract-tests",
+    "keywords": [
+      "grafana-13.4.0",
+      "grafana",
+      "cve-2026-88965",
+      "observability",
+      "provisioning",
+      "observability-as-code",
+      "contract-testing",
+      "regression-testing"
+    ]
   }
 ]
