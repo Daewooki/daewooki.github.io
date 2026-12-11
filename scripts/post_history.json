@@ -10141,5 +10141,39 @@
       "contract-testing",
       "regression-testing"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "tech",
+    "domain": "Backend",
+    "title": "Django 보안 릴리스 배포 런북: 패치와 캐시·세션 정합성까지",
+    "slug": "django-security-release-deployment-runbook",
+    "keywords": [
+      "django-6.1.4",
+      "django",
+      "security-release",
+      "patch-management",
+      "cache-invalidation",
+      "deployment",
+      "session-rotation",
+      "runbook"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "news",
+    "domain": "Security",
+    "title": "IIS 긴급 패치와 접근제어 계약: CVE-2026-105519 런북",
+    "slug": "iis-access-control-contract-runbook",
+    "keywords": [
+      "cve-2026-105519",
+      "iis",
+      "aspnet",
+      "msrc",
+      "kev",
+      "aspnet-forms-auth",
+      "waf-runbook",
+      "config-scanning"
+    ]
   }
 ]
