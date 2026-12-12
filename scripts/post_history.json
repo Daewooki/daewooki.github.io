@@ -10175,5 +10175,39 @@
       "waf-runbook",
       "config-scanning"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "news",
+    "domain": "Web",
+    "title": "Chrome 159 Stable: 보안 수정 273건이 엔터프라이즈 배포 리듬을 흔든다",
+    "slug": "chrome-159-stable-security-rollout",
+    "keywords": [
+      "chrome-159",
+      "chrome",
+      "chromium",
+      "stable-channel",
+      "cve",
+      "enterprise",
+      "security-patching",
+      "release-engineering"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "tech",
+    "domain": "Infrastructure",
+    "title": "Podman auto-update 신뢰 경계 재설계 체크리스트",
+    "slug": "podman-autoupdate-trust-boundary-checklist",
+    "keywords": [
+      "podman-6.2.1",
+      "podman",
+      "autoupdate",
+      "systemd",
+      "security-fix",
+      "container-security",
+      "hardening",
+      "policy-as-code"
+    ]
   }
 ]
