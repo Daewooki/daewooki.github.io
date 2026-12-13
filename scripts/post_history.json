@@ -10209,5 +10209,39 @@
       "hardening",
       "policy-as-code"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "tech",
+    "domain": "DevOps",
+    "title": "Helm 4 마이그레이션: 차트 호환보다 배포 동작 계약을 검증한다",
+    "slug": "helm4-migration-deployment-behavior-contract",
+    "keywords": [
+      "helm-3-eol",
+      "helm",
+      "helm4",
+      "kubernetes",
+      "cicd",
+      "server-side-apply",
+      "plugins",
+      "migration"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "news",
+    "domain": "Languages",
+    "title": "Python 3.15.3·3.14.11 동시 배포: 런타임 공급망 체크리스트",
+    "slug": "python-dual-maintenance-release-supply-chain",
+    "keywords": [
+      "python-3.15.3",
+      "python",
+      "cpython",
+      "runtime-upgrade",
+      "supply-chain",
+      "docker",
+      "manylinux",
+      "openssl"
+    ]
   }
 ]
