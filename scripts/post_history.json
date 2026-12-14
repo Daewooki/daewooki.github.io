@@ -10243,5 +10243,39 @@
       "manylinux",
       "openssl"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "news",
+    "domain": "Cloud",
+    "title": "HCSEC-2026-64와 HCP Terraform 중단: IaC 탈출구 런북 설계",
+    "slug": "hcp-terraform-incident-runbook-design",
+    "keywords": [
+      "hcsec-2026-64",
+      "hcp-terraform",
+      "hashicorp",
+      "incident-response",
+      "credential-rotation",
+      "terraform",
+      "iac",
+      "runbook"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "tech",
+    "domain": "Infrastructure",
+    "title": "CloudNativePG 1.31.0: 기본값 강화와 선언형 권한, OTel 로그",
+    "slug": "cloudnativepg-1-31-defaults-roles-otel-logs",
+    "keywords": [
+      "cloudnativepg-1.31.0",
+      "cloudnativepg",
+      "postgresql",
+      "kubernetes-operator",
+      "opentelemetry",
+      "kubernetes",
+      "backup",
+      "rbac"
+    ]
   }
 ]
