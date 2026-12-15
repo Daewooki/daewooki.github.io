@@ -10277,5 +10277,39 @@
       "backup",
       "rbac"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "news",
+    "domain": "Cloud",
+    "title": "Azure Storage 장애가 연쇄 확산한 이유와 BCDR 설계",
+    "slug": "azure-storage-cascading-failure-bcdr",
+    "keywords": [
+      "azure-storage-2026-12-13",
+      "azure",
+      "storage",
+      "bcdr",
+      "incident-response",
+      "azure-storage",
+      "front-door",
+      "entra-id"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "tech",
+    "domain": "Hardware",
+    "title": "VRAMShare: 혼합 GPU 간 VRAM 공유의 현실적 제약과 운영 포인트",
+    "slug": "vramshare-dmabuf-mixed-gpu-vram-sharing",
+    "keywords": [
+      "vramshare",
+      "dmabuf",
+      "nvidia-drm",
+      "rocm",
+      "nccl",
+      "dma-buf",
+      "amdgpu",
+      "pytorch"
+    ]
   }
 ]
