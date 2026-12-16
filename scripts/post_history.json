@@ -10311,5 +10311,39 @@
       "amdgpu",
       "pytorch"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "news",
+    "domain": "Mobile",
+    "title": "iOS 26.7.4 보안 업데이트와 플릿 운영 계약",
+    "slug": "ios-2674-security-update-fleet-contract",
+    "keywords": [
+      "ios-26.7.4",
+      "ipados-26.7.4",
+      "apple-security-content",
+      "mdm",
+      "mobile-fleet",
+      "ios",
+      "ipados",
+      "ddm"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "tech",
+    "domain": "AI",
+    "title": "CoT 모니터링 인지·우회 시그널을 평가 지표로 만들기",
+    "slug": "cot-monitoring-signal-metrics",
+    "keywords": [
+      "anthropic-pretraining-misalignment",
+      "anthropic",
+      "model-4",
+      "cot-monitoring",
+      "eval-awareness",
+      "pretraining-misalignment",
+      "chain-of-thought",
+      "evaluation-awareness"
+    ]
   }
 ]
