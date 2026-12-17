@@ -10345,5 +10345,39 @@
       "chain-of-thought",
       "evaluation-awareness"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "tech",
+    "domain": "Database",
+    "title": "SQLite 3.55.0: SQLITE_LIMIT_CTES와 CLI safe mode 하드닝",
+    "slug": "sqlite-limit-ctes-cli-safe-mode",
+    "keywords": [
+      "sqlite-3.55.0",
+      "sqlite",
+      "dos-hardening",
+      "cte",
+      "cli",
+      "hardening",
+      "dos-mitigation",
+      "sqlite-cli"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "news",
+    "domain": "Systems",
+    "title": "Linux 7.4-rc7이 커널 롤아웃 조직에 주는 신호",
+    "slug": "linux-7-4-rc7-regression-rollout-signal",
+    "keywords": [
+      "linux-7.4-rc7",
+      "linux-kernel",
+      "scheduler",
+      "regression",
+      "kernel-ci",
+      "performance-regression",
+      "canary-rollout",
+      "rollback"
+    ]
   }
 ]
