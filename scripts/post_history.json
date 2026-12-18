@@ -10379,5 +10379,39 @@
       "canary-rollout",
       "rollback"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "news",
+    "domain": "Infrastructure",
+    "title": "Kubernetes 1.38 업그레이드: 깨지는 지점을 사전 검증 계약으로 고정하기",
+    "slug": "kubernetes-138-upgrade-ops-contract",
+    "keywords": [
+      "kubernetes-1.38.0",
+      "kubernetes",
+      "k8s",
+      "upgrade",
+      "release-notes",
+      "conformance",
+      "opa",
+      "gatekeeper"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "tech",
+    "domain": "Backend",
+    "title": "FastAPI @contextmanager 의존성으로 lifespan 리소스 공유 단순화",
+    "slug": "fastapi-contextmanager-lifespan-resources",
+    "keywords": [
+      "fastapi-0.168.3",
+      "fastapi",
+      "depends",
+      "contextmanager",
+      "lifespan",
+      "dependency-injection",
+      "max-concurrency",
+      "python"
+    ]
   }
 ]
