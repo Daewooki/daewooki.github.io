@@ -10413,5 +10413,39 @@
       "max-concurrency",
       "python"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "type": "tech",
+    "domain": "DevOps",
+    "title": "Docker CLI hybrid PQ TLS 기본 활성화: 호환성 점검",
+    "slug": "docker-cli-pq-tls-compatibility-checklist",
+    "keywords": [
+      "docker-engine-29.10.2",
+      "docker",
+      "pqc-tls",
+      "docker-cli",
+      "release-notes",
+      "tls",
+      "post-quantum",
+      "ml-kem"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "type": "news",
+    "domain": "Tools",
+    "title": "VS Code 1.151: 상주 Agent Host가 만든 운영 경계와 Docker 없는 Dev Containers",
+    "slug": "vscode-1151-agent-host-operations",
+    "keywords": [
+      "vscode-1.151.0",
+      "vscode",
+      "github-environments",
+      "agent-sessions",
+      "automations",
+      "agent-host",
+      "dev-containers",
+      "automation"
+    ]
   }
 ]
