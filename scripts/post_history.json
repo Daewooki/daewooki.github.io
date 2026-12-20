@@ -10447,5 +10447,39 @@
       "dev-containers",
       "automation"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "type": "news",
+    "domain": "Systems",
+    "title": "X.Org Xserver 26.1.0이 데스크톱 운영에 던진 신호",
+    "slug": "xorg-26-1-ops-dependency-signals",
+    "keywords": [
+      "xorg-server-26.1.0",
+      "xorg",
+      "xwayland",
+      "meson",
+      "x11",
+      "wayland",
+      "linux-desktop",
+      "packaging"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "type": "tech",
+    "domain": "AI",
+    "title": "OpenAI self-serve fine-tuning 종료 이후 대체 파이프라인 체크리스트",
+    "slug": "openai-finetuning-eol-pipeline-checklist",
+    "keywords": [
+      "openai-fine-tuning-shutdown-2026-12-15",
+      "openai-api",
+      "fine-tuning",
+      "http-410",
+      "model-lifecycle",
+      "mlops",
+      "evaluation",
+      "governance"
+    ]
   }
 ]
