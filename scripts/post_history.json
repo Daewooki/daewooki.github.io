@@ -10481,5 +10481,39 @@
       "evaluation",
       "governance"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "tech",
+    "domain": "Networking",
+    "title": "RFC 10085 FlowSpec redirect-to-IP: VRF 없이 DDoS 우회 라우팅을 설계하는 법",
+    "slug": "rfc10085-flowspec-redirect-to-ip-vrfless-ddos",
+    "keywords": [
+      "rfc-10085",
+      "bgp-flowspec",
+      "ddos-mitigation",
+      "policy-routing",
+      "yang",
+      "bgp",
+      "flowspec",
+      "redirect-to-ip"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "news",
+    "domain": "Tools",
+    "title": "GitHub Sponsors 빌링 버그가 드러낸 OSS 정산의 단일 실패지점",
+    "slug": "github-sponsors-reconciliation-single-point-failure",
+    "keywords": [
+      "github-sponsors-billing-bug",
+      "github",
+      "sponsors",
+      "billing",
+      "open-source-funding",
+      "github-sponsors",
+      "billing-bug",
+      "ledger"
+    ]
   }
 ]
