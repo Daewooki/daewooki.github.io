@@ -10515,5 +10515,38 @@
       "billing-bug",
       "ledger"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "news",
+    "domain": "OpenSource",
+    "title": "Git 2.98: 대형 레포 push 병목 완화와 Git 3.0 전조",
+    "slug": "git-298-push-alternates-30-signal",
+    "keywords": [
+      "git-2.98",
+      "git",
+      "alternates",
+      "monorepo",
+      "performance",
+      "ci-cd",
+      "release-notes"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "tech",
+    "domain": "Frontend",
+    "title": "Next.js Proxy는 auth boundary가 아니다: 구조 리팩터링",
+    "slug": "nextjs-proxy-auth-boundary-refactor",
+    "keywords": [
+      "nextjs-16.5.2-security",
+      "nextjs",
+      "middleware",
+      "authorization",
+      "security-release",
+      "security",
+      "proxy",
+      "migration"
+    ]
   }
 ]
