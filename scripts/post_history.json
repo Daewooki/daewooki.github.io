@@ -10548,5 +10548,39 @@
       "proxy",
       "migration"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "tech",
+    "domain": "Security",
+    "title": "GO-2026-6610: Go ReverseProxy 응답 스머글링 재현과 차단",
+    "slug": "go-2026-6610-proxy-response-smuggling",
+    "keywords": [
+      "go-2026-6610",
+      "golang",
+      "net-http",
+      "http2",
+      "reverse-proxy",
+      "go",
+      "response-smuggling",
+      "supply-chain"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "news",
+    "domain": "Systems",
+    "title": "Linux 7.4 릴리스: 배포 계약 관점 체크리스트",
+    "slug": "linux-74-ga-rollout-contract-checklist",
+    "keywords": [
+      "linux-7.4",
+      "linux-kernel",
+      "amdgpu",
+      "release-rollout",
+      "regression-testing",
+      "rollout",
+      "drivers",
+      "kernel-command-line"
+    ]
   }
 ]
