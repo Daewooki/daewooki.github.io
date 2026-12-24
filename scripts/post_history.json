@@ -10582,5 +10582,39 @@
       "drivers",
       "kernel-command-line"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "news",
+    "domain": "Security",
+    "title": "OpenSSL 보안 권고 세 건을 DTLS·SBOM 기준으로 빠르게 분류하는 법",
+    "slug": "openssl-advisory-sbom-dtls-triage",
+    "keywords": [
+      "openssl",
+      "cve-2026-95690",
+      "cve-2026-121481",
+      "cve-2026-120664",
+      "dtls",
+      "cve",
+      "sbom",
+      "container-security"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "tech",
+    "domain": "Languages",
+    "title": "Kotlin 2.5.20-Beta1 Java source resolution을 CI로 검증하기",
+    "slug": "kotlin-eap-java-resolution-ci-contract-tests",
+    "keywords": [
+      "kotlin",
+      "2.5.20-beta1",
+      "k2",
+      "gradle-plugin",
+      "java-interop",
+      "gradle",
+      "ci",
+      "kapt"
+    ]
   }
 ]
