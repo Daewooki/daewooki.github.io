@@ -10616,5 +10616,39 @@
       "ci",
       "kapt"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "tech",
+    "domain": "Backend",
+    "title": "PHP 8.2 EOL 앞두고 연말 안전 업그레이드 체크리스트",
+    "slug": "php-eol-year-end-safe-upgrade",
+    "keywords": [
+      "php-8-2-eol-2026-12-31",
+      "php",
+      "runtime-upgrade",
+      "composer",
+      "ci",
+      "eol",
+      "docker",
+      "upgrade-rollout"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "news",
+    "domain": "Data",
+    "title": "Confluent Cloud sign-up 장애가 보여준 온보딩 control plane의 실제 가용성",
+    "slug": "confluent-cloud-signup-control-plane-outage",
+    "keywords": [
+      "confluent-signup-incident-2026-12-22",
+      "confluent-cloud",
+      "control-plane",
+      "onboarding",
+      "statuspage",
+      "incident-analysis",
+      "terraform",
+      "sre"
+    ]
   }
 ]
