@@ -10650,5 +10650,38 @@
       "terraform",
       "sre"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "news",
+    "domain": "Frontend",
+    "title": "Vercel 엣지 장애를 프론트에서 흡수하는 설계: 보안 챌린지·MFA·API 실패 패턴",
+    "slug": "vercel-edge-outage-frontend-resilience",
+    "keywords": [
+      "vercel-cdn-function-errors-2026-12-19",
+      "vercel",
+      "cdn",
+      "edge-functions",
+      "resilience",
+      "nextjs",
+      "circuit-breaker"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "tech",
+    "domain": "Database",
+    "title": "ClickHouse 업그레이드 리스크를 system.changelog로 SQL화하기",
+    "slug": "clickhouse-system-changelog-ci-gate",
+    "keywords": [
+      "clickhouse-26.12",
+      "clickhouse",
+      "system-changelog",
+      "upgrade",
+      "backward-incompatible",
+      "upgrade-risk",
+      "ci-gate",
+      "system-tables"
+    ]
   }
 ]
