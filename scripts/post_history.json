@@ -10683,5 +10683,39 @@
       "ci-gate",
       "system-tables"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "tech",
+    "domain": "Data",
+    "title": "Prometheus 3.17 업그레이드를 회귀 테스트 계약으로 고정하기",
+    "slug": "prometheus-317-upgrade-regression-contract",
+    "keywords": [
+      "prometheus-3.17.0",
+      "prometheus",
+      "remote-write",
+      "otlp",
+      "kubernetes-sd",
+      "opentelemetry",
+      "kubernetes",
+      "regression-testing"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "news",
+    "domain": "Mobile",
+    "title": "iOS/iPadOS 27.3.1 KEV 등재와 MDM 업데이트 SLA 재설계",
+    "slug": "ios-ipados-2731-kev-mdm-sla",
+    "keywords": [
+      "cve-2026-145459",
+      "ios-27.3.1",
+      "ipados-27.3.1",
+      "mobilebackup",
+      "kev-catalog",
+      "ios",
+      "ipados",
+      "mdm"
+    ]
   }
 ]
