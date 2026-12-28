@@ -10717,5 +10717,38 @@
       "ipados",
       "mdm"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "news",
+    "domain": "Languages",
+    "title": "Rust 1.101.0 릴리스가 CI 캐시·재현 빌드에 만드는 리스크 체크리스트",
+    "slug": "rust-1101-ci-repro-build-checklist",
+    "keywords": [
+      "rust-1.101.0",
+      "rust",
+      "cargo",
+      "toolchain",
+      "release-notes",
+      "ci",
+      "reproducible-builds",
+      "debugging"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "tech",
+    "domain": "Web",
+    "title": "Chrome 160의 XSLT 중단: 레거시 XML을 폴백 계약으로",
+    "slug": "chrome-xslt-fallback-contract-migration",
+    "keywords": [
+      "chrome-160",
+      "chrome",
+      "xslt",
+      "enterprise-policy",
+      "origin-trial",
+      "xml",
+      "migration"
+    ]
   }
 ]
