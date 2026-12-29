@@ -10750,5 +10750,39 @@
       "xml",
       "migration"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "tech",
+    "domain": "Web",
+    "title": "Apache HTTP Server 2.4.72 보안 업데이트: HTTP/2·TLS 노출면 점검 플로우",
+    "slug": "apache-2472-http2-tls-audit-runbook",
+    "keywords": [
+      "apache-http-server-2.4.72",
+      "http2",
+      "modssl",
+      "cve",
+      "patch-management",
+      "apache-httpd",
+      "mod-ssl",
+      "proxy-chain"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "news",
+    "domain": "Networking",
+    "title": "Cloudflare Network Route Leak이 R2 장애로 번지는 경로",
+    "slug": "cloudflare-route-leak-r2-failure-paths",
+    "keywords": [
+      "cloudflare-route-leak",
+      "cloudflare",
+      "bgp",
+      "anycast",
+      "multi-cdn",
+      "route-leak",
+      "r2",
+      "sre"
+    ]
   }
 ]
