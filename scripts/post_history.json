@@ -10784,5 +10784,39 @@
       "r2",
       "sre"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "news",
+    "domain": "Infrastructure",
+    "title": "DoorDash 주문 처리 장애: 재시도 폭풍이 코어 DB로 번지는 길",
+    "slug": "doordash-retry-storm-core-db",
+    "keywords": [
+      "doordash-order-health-impacted-2026-12-27",
+      "doordash",
+      "retry-storm",
+      "capacity-planning",
+      "database-overload",
+      "incident-postmortem",
+      "circuit-breaker",
+      "bulkhead"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "tech",
+    "domain": "DevOps",
+    "title": "Argo CD .git 심볼릭 링크 RCE를 정책으로 막는 법: safe.bareRepository=explicit",
+    "slug": "argocd-gitconfig-bare-repository-policy",
+    "keywords": [
+      "ghsa-32j2-vqvw-hj3m",
+      "argo-cd",
+      "git",
+      "gitops",
+      "kubernetes",
+      "argocd",
+      "kubernetes-security",
+      "gitconfig"
+    ]
   }
 ]
