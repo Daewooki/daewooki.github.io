@@ -10818,5 +10818,39 @@
       "kubernetes-security",
       "gitconfig"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "tech",
+    "domain": "Hardware",
+    "title": "Aurora Silicon 이후: Apple Silicon Linux 전력·GPU wake-up 계측 루틴",
+    "slug": "apple-silicon-linux-power-metrics-routine",
+    "keywords": [
+      "aurora-silicon-beta",
+      "apple-silicon",
+      "linux",
+      "power-management",
+      "gpu-wakeups",
+      "linux-power",
+      "measurement",
+      "ftrace"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "news",
+    "domain": "Cloud",
+    "title": "CEM 침해에서 MDM 런북이 터지는 이유와 회전 템플릿",
+    "slug": "cem-breach-credential-rotation-runbook",
+    "keywords": [
+      "citrix-cem-cloud-breach-2026-12-24",
+      "citrix",
+      "endpoint-management",
+      "cve-2026-90436",
+      "credential-rotation",
+      "mdm",
+      "incident-response",
+      "entra-id"
+    ]
   }
 ]
