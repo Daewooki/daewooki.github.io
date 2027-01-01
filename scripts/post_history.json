@@ -10852,5 +10852,38 @@
       "incident-response",
       "entra-id"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "news",
+    "domain": "Cloud",
+    "title": "Linode Cloud Manager/API 장애가 드러낸 컨트롤플레인 SLO와 자동화 방어선",
+    "slug": "linode-control-plane-api-outage-automation",
+    "keywords": [
+      "linode-cloud-manager-api-outage",
+      "linode",
+      "akamai",
+      "control-plane",
+      "postmortem",
+      "iac",
+      "terraform",
+      "circuit-breaker"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "tech",
+    "domain": "Database",
+    "title": "Picodata 26.3의 PostgreSQL 호환 JSON을 마이그레이션 계약으로 검증하기",
+    "slug": "picodata-json-migration-contract",
+    "keywords": [
+      "picodata-26.3",
+      "picodata",
+      "postgresql",
+      "json",
+      "benchmark",
+      "jsonb",
+      "migration-testing"
+    ]
   }
 ]
