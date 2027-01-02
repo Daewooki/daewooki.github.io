@@ -10885,5 +10885,39 @@
       "jsonb",
       "migration-testing"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "tech",
+    "domain": "Infrastructure",
+    "title": "RabbitMQ 지원 종료일 중심으로 업그레이드 리듬 설계하기: 4.3에서 4.4로",
+    "slug": "rabbitmq-upgrade-rhythm-4-4",
+    "keywords": [
+      "rabbitmq-4.3-eol",
+      "rabbitmq",
+      "amqp",
+      "upgrade",
+      "support-lifecycle",
+      "upgrade-policy",
+      "rolling-upgrade",
+      "lts"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "news",
+    "domain": "Security",
+    "title": "OpenSSH 10.7: SSH 플릿 패치 롤아웃 체크리스트",
+    "slug": "openssh-10-7-ssh-fleet-rollout-checklist",
+    "keywords": [
+      "openssh-10.7",
+      "openssh",
+      "ssh",
+      "sftp",
+      "security-fix",
+      "ssh-client",
+      "multiplexing",
+      "patch-rollout"
+    ]
   }
 ]
